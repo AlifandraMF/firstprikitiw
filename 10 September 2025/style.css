@@ -1,0 +1,108 @@
+/* body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f1f1f1;
+  font-size: 24px;
+}
+
+h1 {
+  font-size: 18px;
+  color: red;
+}
+
+@media screen and (min-width: 400px) {
+  body {
+    background-color: lightblue;
+  }
+
+  h1 {
+    font-size: 24px;
+    text-align: center;
+    color: blue;
+  }
+} */
+
+.box {
+  width: 100px;
+  height: 100px;
+  font-size: 28px;
+  margin-left: 30px;
+  background: #0000;
+  transition: transform 0.5s, background-color 0.5s;
+  border-radius: 10px;
+}
+
+.box:hover {
+  transform: scale(1.2) rotate(45deg);
+  background-color: #0000;
+}
+
+.animation-box {
+    width: 100px;
+    height: 100px;
+    background: #8b5cf6;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-80px);
+    }
+}
+
+.keyframe-box {
+width: 10px;
+height: 10px;
+margin-left: 500px;
+background: #10b981;
+position: relative;
+animation: colorChange 1ms infinite;
+}
+
+@keyframes colorChange {
+0% {
+    background-image: url(waswiswus.jpg); left:0px; top:0px;
+}
+25% {
+    background-image: url(waswiswus.jpg); left:500px; top:0px;
+}
+50% {
+    background-image: url(waswiswus.jpg); left:500px; top:500px;;
+}
+75% {
+    background-image: url(waswiswus.jpg); left:0px; top:500px;
+}
+100% {
+   background-image: url(waswiswus.jpg); left:0px; top:0px;
+}
+}
+
+.edan {
+width: 10px;
+height: 10px;
+margin-left: 500px;
+background: #10b981;
+position: relative;
+animation: colorChange 1ms infinite;
+}
+
+@keyframes colorChange {
+0% {
+    background-image: url(waswiswus.jpg); left:0px; top:0px;
+}
+25% {
+    background-image: url(waswiswus.jpg); left:500px; top:0px;
+}
+50% {
+    background-image: url(waswiswus.jpg); left:500px; top:500px;;
+}
+75% {
+    background-image: url(waswiswus.jpg); left:0px; top:500px;
+}
+100% {
+   background-image: url(waswiswus.jpg); left:0px; top:0px;
+}
+}
